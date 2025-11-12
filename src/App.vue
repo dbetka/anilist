@@ -7,7 +7,7 @@
     <RouterLink to="/">Go to Home</RouterLink>
     <RouterLink to="/about">Go to About</RouterLink>
   </nav>
-  <main>
+  <main class="p-4">
     <RouterView />
   </main>
 </template>
